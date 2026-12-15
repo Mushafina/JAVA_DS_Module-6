@@ -54,7 +54,8 @@ public class main
 
 ## Output:
 
-![Image](2.png)
+<img width="468" height="500" alt="image" src="https://github.com/user-attachments/assets/7490e24a-80a5-456a-874b-66e170752974" />
+
 
 ## Result:
 Thus, the Java program to Count how many times a number appears in an array recursively is implemented successfully.
